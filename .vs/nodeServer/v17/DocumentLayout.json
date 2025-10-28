@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\VisualStudioProjects\\nodeServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|e:\\visualstudioprojects\\nodeserver\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|e:\\visualstudioprojects\\nodeserver\\serversender.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|solutionrelative:serversender.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|e:\\visualstudioprojects\\nodeserver\\serverparams.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|solutionrelative:serverparams.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|e:\\visualstudioprojects\\nodeserver\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|solutionrelative:app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|e:\\visualstudioprojects\\nodeserver\\archiver.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|solutionrelative:archiver.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|e:\\visualstudioprojects\\nodeserver\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|e:\\visualstudioprojects\\nodeserver\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B609204C-106A-746A-1A37-AAB173A916B8}|nodeServer.esproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "serverParams.js",
+              "DocumentMoniker": "E:\\VisualStudioProjects\\nodeServer\\serverParams.js",
+              "RelativeDocumentMoniker": "serverParams.js",
+              "ToolTip": "E:\\VisualStudioProjects\\nodeServer\\serverParams.js",
+              "RelativeToolTip": "serverParams.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-27T05:22:05.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "serverSender.js",
+              "DocumentMoniker": "E:\\VisualStudioProjects\\nodeServer\\serverSender.js",
+              "RelativeDocumentMoniker": "serverSender.js",
+              "ToolTip": "E:\\VisualStudioProjects\\nodeServer\\serverSender.js",
+              "RelativeToolTip": "serverSender.js",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-27T04:53:16.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "app.js",
+              "DocumentMoniker": "E:\\VisualStudioProjects\\nodeServer\\app.js",
+              "RelativeDocumentMoniker": "app.js",
+              "ToolTip": "E:\\VisualStudioProjects\\nodeServer\\app.js",
+              "RelativeToolTip": "app.js",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-24T07:46:18.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "archiver.js",
+              "DocumentMoniker": "E:\\VisualStudioProjects\\nodeServer\\archiver.js",
+              "RelativeDocumentMoniker": "archiver.js",
+              "ToolTip": "E:\\VisualStudioProjects\\nodeServer\\archiver.js",
+              "RelativeToolTip": "archiver.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-24T07:46:17.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".env",
+              "DocumentMoniker": "E:\\VisualStudioProjects\\nodeServer\\.env",
+              "RelativeDocumentMoniker": ".env",
+              "ToolTip": "E:\\VisualStudioProjects\\nodeServer\\.env",
+              "RelativeToolTip": ".env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-24T07:14:05.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "E:\\VisualStudioProjects\\nodeServer\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "E:\\VisualStudioProjects\\nodeServer\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-23T04:50:52.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "E:\\VisualStudioProjects\\nodeServer\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "E:\\VisualStudioProjects\\nodeServer\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-10-23T04:50:44.952Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 78,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
